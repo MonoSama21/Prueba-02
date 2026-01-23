@@ -10,6 +10,7 @@ declare global {
   }
 }
 
+
 export const verificarToken = (req: Request, res: Response, next: NextFunction): void => {
   try {
     const authHeader = req.headers['authorization'];  // EN LAS PETICIONES HTTP BUSCA EL BEARER TOKEN
